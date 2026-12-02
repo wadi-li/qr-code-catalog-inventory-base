@@ -76,6 +76,8 @@ class MainActivity : AppCompatActivity() {
         b.groupFilter.setOnClickListener { pickFilter(false) }
         b.sortBtn.setOnClickListener { pickSort() }
 
+        val donationItem = b.toolbar.menu.add("Поддержать разработку")
+        donationItem.setOnMenuItemClickListener { showDonation(); true }
         b.toolbar.setOnMenuItemClickListener { mi ->
             when (mi.itemId) {
                 R.id.mTheme -> { pickTheme(); true }
@@ -89,6 +91,18 @@ class MainActivity : AppCompatActivity() {
             }
         }
         reload()
+    }
+
+    private fun showDonation() {
+        val content = android.webkit.WebView(this)
+        val dialog = androidx.appcompat.app.AlertDialog.Builder(this)
+            .setView(content).setPositiveButton("Закрыть", null).create()
+        dialog.setOnDismissListener {
+            (content.parent as? android.view.ViewGroup)?.removeView(content)
+            content.destroy()
+        }
+        content.loadUrl("file:///android_asset/wadi-donation.html")
+        dialog.show()
     }
 
     override fun onResume() { super.onResume(); reload() }
