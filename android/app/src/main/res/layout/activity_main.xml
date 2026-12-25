@@ -97,6 +97,17 @@
             android:paddingTop="6dp"
             android:paddingBottom="88dp" />
 
+        <ImageView
+            android:id="@+id/emptyIllustration"
+            android:layout_width="match_parent"
+            android:layout_height="140dp"
+            android:layout_marginHorizontal="24dp"
+            android:layout_marginTop="16dp"
+            android:scaleType="fitCenter"
+            android:contentDescription="@string/barcode_illustration"
+            android:src="@drawable/barcode_label"
+            android:visibility="gone" />
+
         <TextView
             android:id="@+id/emptyView"
             android:layout_width="match_parent"

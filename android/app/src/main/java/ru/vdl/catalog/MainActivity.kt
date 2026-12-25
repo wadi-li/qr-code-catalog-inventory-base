@@ -124,6 +124,7 @@ class MainActivity : AppCompatActivity() {
         b.countLine.text = if (items.size == total) "$total записей в каталоге" else "${items.size} из $total записей"
         b.typeFilter.text = if (filterType.isBlank()) "Тип: все" else "Тип: $filterType"
         b.groupFilter.text = if (filterGroup.isBlank()) "Группа: все" else "Группа: $filterGroup"
+        b.emptyIllustration.visibility = if (total == 0) View.VISIBLE else View.GONE
         val empty = items.isEmpty()
         b.emptyView.visibility = if (empty) View.VISIBLE else View.GONE
         b.list.visibility = if (empty) View.GONE else View.VISIBLE
