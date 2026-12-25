@@ -1,11 +1,11 @@
 <div align="center">
-  <h1>Каталог предметов 2.0</h1>
+  <h1>Каталог предметов 2.1</h1>
   <p><strong>Каталог, QR- и штрих-коды, инвентаризация оборудования и вещей</strong></p>
   <p>
     <a href="https://github.com/wadi-li/qr-code-catalog-inventory-base/raw/refs/heads/main/release/QR-code-Inventory-Database.apk"><img src="assets/download-apk.svg" alt="Скачать APK" width="190"></a>
     <a href="https://github.com/wadi-li/qr-code-catalog-inventory-base/archive/refs/heads/main.zip"><img src="assets/download-zip.svg" alt="Скачать ZIP" width="190"></a>
   </p>
-  <p>Android 7.0+ · Многоязычная отладочная сборка</p>
+  <p>Версия 2.1 · Android 7.0+ · Отладочная сборка</p>
   <p><a href="https://wadi-li.github.io/qr-code-catalog-inventory-base/">Веб-версия</a> · <a href="https://github.com/wadi-li/qr-code-catalog-inventory-base/tree/main/android">Исходный код Android</a> · <a href="https://github.com/wadi-li/qr-code-catalog-inventory-base/releases">Все релизы</a></p>
   <p><img src="assets/barcode-label-clean.png" alt="Фотография штрихкода на бирке предмета" width="220"></p>
 </div>
@@ -17,7 +17,7 @@
 QR) — первое поле и ключ записи. Дата и время создания подставляются автоматически,
 но их можно изменить вручную.
 
-**Загрузка APK:** текущая многоязычная сборка подписана отладочным ключом. Она устанавливается отдельно от подписанного релиза 2.0. [Подписанный релиз 2.0](release/QR-code-Inventory-Database-2.0-signed.apk) сохраняется для обновлений существующей установки.
+**Загрузка APK:** версия 2.1 с четырьмя языками и обновлённой иллюстрацией бирки подписана отладочным ключом. Она устанавливается отдельно от подписанного релиза 2.0. [Подписанный релиз 2.0](release/QR-code-Inventory-Database-2.0-signed.apk) сохраняется для обновлений существующей установки.
 
 **Языки интерфейса:** русский, English, Français, Español. Выбор языка доступен в меню Android и в верхней панели веб-версии.
 
