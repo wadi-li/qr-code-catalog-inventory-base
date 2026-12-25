@@ -993,5 +993,10 @@
     "en": "Create an archive and send now",
     "fr": "Créez une archive et envoyez-la maintenant",
     "es": "Crea un archivo y envíalo ahora"
+  },
+  "Камера читает QR и линейные штрих-коды с помощью встроенной библиотеки.": {
+    "en": "The camera reads QR and linear barcodes using the built-in library.",
+    "fr": "La caméra lit les codes QR et les codes-barres linéaires grâce à la bibliothèque intégrée.",
+    "es": "La cámara lee códigos QR y códigos de barras lineales con la biblioteca integrada."
   }
 }

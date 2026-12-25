@@ -6,7 +6,7 @@
     <a href="https://github.com/wadi-li/qr-code-catalog-inventory-base/archive/refs/heads/main.zip"><img src="assets/download-zip.svg" alt="Скачать ZIP" width="190"></a>
   </p>
   <p>Android 7.0+ · Многоязычная отладочная сборка</p>
-  <p><a href="https://wadi-li.github.io/qr-code-catalog-inventory-base/web/index.html">Веб-версия</a> · <a href="https://github.com/wadi-li/qr-code-catalog-inventory-base/tree/main/android">Исходный код Android</a> · <a href="https://github.com/wadi-li/qr-code-catalog-inventory-base/releases">Все релизы</a></p>
+  <p><a href="https://wadi-li.github.io/qr-code-catalog-inventory-base/">Веб-версия</a> · <a href="https://github.com/wadi-li/qr-code-catalog-inventory-base/tree/main/android">Исходный код Android</a> · <a href="https://github.com/wadi-li/qr-code-catalog-inventory-base/releases">Все релизы</a></p>
   <p><img src="assets/barcode-label.jpg" alt="Фотография штрихкода на бирке предмета" width="420"></p>
 </div>
 
@@ -26,7 +26,7 @@ QR) — первое поле и ключ записи. Дата и время �
 | Файл | Что это |
 |---|---|
 | `android/` | Исходники Android-приложения (Kotlin, Gradle) |
-| `web/index.html` | Веб-версия для компьютера: один автономный файл, интернет не нужен |
+| `index.html` | Веб-версия для компьютера: один автономный файл, интернет не нужен |
 | `release/QR-code-Inventory-Database.apk` | Многоязычная отладочная сборка для Android 7.0+ |
 
 ---
@@ -87,7 +87,9 @@ Android сам решает, когда запустить фоновую зад
 
 ## 2. Веб-версия для компьютера
 
-Откройте `web/index.html` двойным щелчком в любом браузере. Один файл, никаких
+Откройте [каталог на GitHub Pages](https://wadi-li.github.io/qr-code-catalog-inventory-base/) и работайте прямо в браузере. После первого посещения сайт доступен офлайн. В поддерживаемых браузерах его можно установить через меню браузера.
+
+Для локального запуска откройте `index.html` двойным щелчком в любом браузере. Один файл, никаких
 установок и интернета: библиотека распознавания QR вшита внутрь. Данные лежат в
 localStorage этого браузера в этом профиле, поэтому **регулярно делайте архив**.
 
