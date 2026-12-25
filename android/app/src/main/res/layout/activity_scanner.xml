@@ -31,7 +31,7 @@
         android:paddingHorizontal="24dp"
         android:textColor="#FFFFFF"
         android:textSize="15sp"
-        android:text="Наведите камеру на штрих-код или QR-код" />
+        android:text="@string/ui_448c6e8c2fef" />
 
     <LinearLayout
         android:layout_width="match_parent"

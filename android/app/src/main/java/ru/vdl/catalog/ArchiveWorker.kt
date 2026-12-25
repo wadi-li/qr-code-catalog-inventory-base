@@ -23,26 +23,26 @@ class ArchiveWorker(ctx: Context, params: WorkerParameters) : CoroutineWorker(ct
         val p = Prefs(ctx)
         try {
             val file = Archive.build(ctx)
-            var info = "Архив создан: ${file.name} (${file.length() / 1024} КБ)"
+            var info = tr(R.string.ui_2d00e48c396d, file.name, file.length() / 1024)
             if (p.emailEnabled && p.smtpConfigured) {
                 try {
                     Archive.sendByEmail(ctx, file)
-                    info += ", отправлен на ${p.mailTo}"
+                    info += tr(R.string.ui_495213efef07, p.mailTo)
                 } catch (e: Exception) {
-                    info += ", ошибка отправки: ${e.message}"
+                    info += tr(R.string.ui_e6d2fc280eea, e.message)
                     p.lastArchiveAt = System.currentTimeMillis()
                     p.lastArchiveInfo = info
-                    notify(ctx, "Архив создан, письмо не ушло", e.message ?: "ошибка SMTP")
+                    notify(ctx, tr(R.string.ui_fe62fe50f175), e.message ?: tr(R.string.ui_ebc48f166fc9))
                     return@withContext Result.retry()
                 }
             }
             p.lastArchiveAt = System.currentTimeMillis()
             p.lastArchiveInfo = info
-            notify(ctx, "Плановый архив каталога", info)
+            notify(ctx, tr(R.string.ui_e04365763e8f), info)
             Result.success()
         } catch (e: Exception) {
-            p.lastArchiveInfo = "Ошибка архивации: ${e.message}"
-            notify(ctx, "Ошибка архивации", e.message ?: "неизвестная ошибка")
+            p.lastArchiveInfo = tr(R.string.ui_2536a36676fd, e.message)
+            notify(ctx, tr(R.string.ui_f3a01a2a2e76), e.message ?: tr(R.string.ui_6546d8cfdf62))
             Result.retry()
         }
     }
@@ -71,7 +71,7 @@ class ArchiveWorker(ctx: Context, params: WorkerParameters) : CoroutineWorker(ct
             val nm = ctx.getSystemService(Context.NOTIFICATION_SERVICE) as NotificationManager
             if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
                 nm.createNotificationChannel(
-                    NotificationChannel(CH, "Архивация каталога", NotificationManager.IMPORTANCE_LOW)
+                    NotificationChannel(CH, tr(R.string.ui_23177a40be85), NotificationManager.IMPORTANCE_LOW)
                 )
             }
             val n = NotificationCompat.Builder(ctx, CH)

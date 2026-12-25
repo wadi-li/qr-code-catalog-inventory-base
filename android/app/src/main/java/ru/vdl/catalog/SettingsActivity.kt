@@ -15,15 +15,15 @@ class SettingsActivity : AppCompatActivity() {
     private lateinit var p: Prefs
 
     private val periods = listOf(
-        "Выключено" to 0,
-        "Каждый час" to 1,
-        "Каждые 6 часов" to 6,
-        "Каждые 12 часов" to 12,
-        "Раз в сутки" to 24,
-        "Раз в 3 дня" to 72,
-        "Раз в неделю" to 168,
-        "Раз в 2 недели" to 336,
-        "Раз в месяц (30 дней)" to 720
+        tr(R.string.ui_20494f41aba3) to 0,
+        tr(R.string.ui_d0e36808e3fc) to 1,
+        tr(R.string.ui_33df1ba8b70f) to 6,
+        tr(R.string.ui_c76b1a279226) to 12,
+        tr(R.string.ui_81f4c3615e6f) to 24,
+        tr(R.string.ui_b7ec66ada1ca) to 72,
+        tr(R.string.ui_375871550ab5) to 168,
+        tr(R.string.ui_0d4e532fe380) to 336,
+        tr(R.string.ui_e204049106e4) to 720
     )
 
     override fun onCreate(savedInstanceState: Bundle?) {
@@ -52,7 +52,7 @@ class SettingsActivity : AppCompatActivity() {
         }
 
         b.customHours.setText(p.periodHours.toString())
-        b.periodInput.setText(periods.firstOrNull { it.second == p.periodHours }?.first ?: "Свой период", false)
+        b.periodInput.setText(periods.firstOrNull { it.second == p.periodHours }?.first ?: tr(R.string.ui_b26ae6516c28), false)
         b.keepInput.setText(p.keepArchives.toString())
         b.emailSwitch.isChecked = p.emailEnabled
         b.hostInput.setText(p.smtpHost)
@@ -87,34 +87,34 @@ class SettingsActivity : AppCompatActivity() {
         p.mailFrom = b.fromInput.text.toString()
         p.mailTo = b.toInput.text.toString()
         b.customHours.setText(p.periodHours.toString())
-        b.periodInput.setText(periods.firstOrNull { it.second == p.periodHours }?.first ?: "Свой период: ${p.periodHours} ч", false)
+        b.periodInput.setText(periods.firstOrNull { it.second == p.periodHours }?.first ?: tr(R.string.ui_98717c26516d, p.periodHours), false)
         ArchiveWorker.reschedule(this)
         Archive.prune(this)
-        if (notify) Toast.makeText(this, "Настройки сохранены", Toast.LENGTH_SHORT).show()
+        if (notify) Toast.makeText(this, tr(R.string.ui_babdb58139be), Toast.LENGTH_SHORT).show()
         updateStatus()
     }
 
     private fun updateStatus() {
         val n = Db.get(this).count()
-        val period = if (p.periodHours <= 0) "плановая архивация выключена" else "период: каждые ${p.periodHours} ч"
-        val last = if (p.lastArchiveAt > 0) "\nПоследний архив: ${Fmt.human(p.lastArchiveAt)}\n${p.lastArchiveInfo}" else "\nАрхивов ещё не было"
+        val period = if (p.periodHours <= 0) tr(R.string.ui_831230d885e3) else tr(R.string.ui_4947ff771ebd, p.periodHours)
+        val last = if (p.lastArchiveAt > 0) tr(R.string.ui_1bbaaa4f3f03, Fmt.human(p.lastArchiveAt), p.lastArchiveInfo) else tr(R.string.ui_e164cfe7168e)
         val files = Archive.dir(this).listFiles()?.size ?: 0
-        b.statusLine.text = "Записей в каталоге: $n · $period · архивов на устройстве: $files$last"
+        b.statusLine.text = tr(R.string.ui_3e3dfc686107, n, period, files, last)
     }
 
     private fun sendNow() {
-        Toast.makeText(this, "Создаю архив…", Toast.LENGTH_SHORT).show()
+        Toast.makeText(this, tr(R.string.ui_4cc4343a6b2e), Toast.LENGTH_SHORT).show()
         thread {
             try {
                 val f = Archive.build(this)
-                var msg = "Архив создан: ${f.name}"
-                if (p.smtpConfigured) { Archive.sendByEmail(this, f); msg += "\nОтправлен на ${p.mailTo}" }
-                else msg += "\nSMTP не настроен — письмо не отправлено"
+                var msg = tr(R.string.ui_1cabfca65b84, f.name)
+                if (p.smtpConfigured) { Archive.sendByEmail(this, f); msg += tr(R.string.ui_4d7d8a2a36ee, p.mailTo) }
+                else msg += tr(R.string.ui_0269fc2121af)
                 p.lastArchiveAt = System.currentTimeMillis()
                 p.lastArchiveInfo = msg.replace("\n", ", ")
                 runOnUiThread { Toast.makeText(this, msg, Toast.LENGTH_LONG).show(); updateStatus() }
             } catch (e: Exception) {
-                runOnUiThread { Toast.makeText(this, "Ошибка: ${e.message}", Toast.LENGTH_LONG).show() }
+                runOnUiThread { Toast.makeText(this, tr(R.string.ui_1d59ac28af84, e.message), Toast.LENGTH_LONG).show() }
             }
         }
     }
@@ -127,13 +127,13 @@ class SettingsActivity : AppCompatActivity() {
                 val i = Intent(Intent.ACTION_SEND).apply {
                     type = "application/zip"
                     putExtra(Intent.EXTRA_STREAM, uri)
-                    putExtra(Intent.EXTRA_SUBJECT, "Архив каталога предметов ${Fmt.human(System.currentTimeMillis())}")
+                    putExtra(Intent.EXTRA_SUBJECT, tr(R.string.ui_402a2cf24507, Fmt.human(System.currentTimeMillis())))
                     if (p.mailTo.isNotBlank()) putExtra(Intent.EXTRA_EMAIL, arrayOf(p.mailTo))
                     addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
                 }
-                runOnUiThread { startActivity(Intent.createChooser(i, "Отправить архив")) }
+                runOnUiThread { startActivity(Intent.createChooser(i, tr(R.string.ui_1d3cc2513baf))) }
             } catch (e: Exception) {
-                runOnUiThread { Toast.makeText(this, "Ошибка: ${e.message}", Toast.LENGTH_LONG).show() }
+                runOnUiThread { Toast.makeText(this, tr(R.string.ui_1d59ac28af84, e.message), Toast.LENGTH_LONG).show() }
             }
         }
     }

@@ -28,7 +28,7 @@
                 style="@style/TextAppearance.Material3.TitleMedium"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Тема оформления" />
+                android:text="@string/ui_be8dc4f53d3f" />
 
             <RadioGroup
                 android:id="@+id/themeGroup"
@@ -37,11 +37,11 @@
                 android:layout_marginTop="4dp">
 
                 <RadioButton android:id="@+id/themeSystem" android:layout_width="match_parent"
-                    android:layout_height="wrap_content" android:text="Как на устройстве" />
+                    android:layout_height="wrap_content" android:text="@string/ui_3501f79e8c68" />
                 <RadioButton android:id="@+id/themeLight" android:layout_width="match_parent"
-                    android:layout_height="wrap_content" android:text="Светлая" />
+                    android:layout_height="wrap_content" android:text="@string/ui_f0cd3a603372" />
                 <RadioButton android:id="@+id/themeDark" android:layout_width="match_parent"
-                    android:layout_height="wrap_content" android:text="Тёмная" />
+                    android:layout_height="wrap_content" android:text="@string/ui_1eecfcaa7bdb" />
             </RadioGroup>
 
             <View android:layout_width="match_parent" android:layout_height="1dp"
@@ -51,14 +51,14 @@
                 style="@style/TextAppearance.Material3.TitleMedium"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Плановая архивация" />
+                android:text="@string/ui_3a9b400577cd" />
 
             <com.google.android.material.textfield.TextInputLayout
                 style="@style/Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="8dp"
-                android:hint="Период">
+                android:hint="@string/ui_e97ca72e2ca5">
 
                 <com.google.android.material.textfield.MaterialAutoCompleteTextView
                     android:id="@+id/periodInput"
@@ -73,7 +73,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="10dp"
-                android:hint="Свой период, часов (0 — выключить)">
+                android:hint="@string/ui_0db25d8f013d">
 
                 <com.google.android.material.textfield.TextInputEditText
                     android:id="@+id/customHours"
@@ -88,7 +88,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="10dp"
-                android:hint="Хранить архивов на устройстве, шт.">
+                android:hint="@string/ui_ecfb2e71bd56">
 
                 <com.google.android.material.textfield.TextInputEditText
                     android:id="@+id/keepInput"
@@ -105,21 +105,21 @@
                 style="@style/TextAppearance.Material3.TitleMedium"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Отправка архива на e-mail (SMTP)" />
+                android:text="@string/ui_0a190cfa398a" />
 
             <com.google.android.material.materialswitch.MaterialSwitch
                 android:id="@+id/emailSwitch"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="6dp"
-                android:text="Отправлять архив автоматически" />
+                android:text="@string/ui_4ac0a7ef1a88" />
 
             <com.google.android.material.textfield.TextInputLayout
                 style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="10dp"
-                android:hint="SMTP-сервер (напр. smtp.yandex.ru)">
+                android:hint="@string/ui_af56be7fef6a">
 
                 <com.google.android.material.textfield.TextInputEditText
                     android:id="@+id/hostInput"
@@ -140,7 +140,7 @@
                     android:layout_width="0dp"
                     android:layout_weight="1"
                     android:layout_height="wrap_content"
-                    android:hint="Порт">
+                    android:hint="@string/ui_90947197f86b">
 
                     <com.google.android.material.textfield.TextInputEditText
                         android:id="@+id/portInput"
@@ -165,7 +165,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="10dp"
-                android:hint="Логин (полный адрес)">
+                android:hint="@string/ui_a53071037567">
 
                 <com.google.android.material.textfield.TextInputEditText
                     android:id="@+id/userInput"
@@ -180,7 +180,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="10dp"
-                android:hint="Пароль приложения"
+                android:hint="@string/ui_453315af9c27"
                 app:endIconMode="password_toggle">
 
                 <com.google.android.material.textfield.TextInputEditText
@@ -196,7 +196,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="10dp"
-                android:hint="От кого (если отличается от логина)">
+                android:hint="@string/ui_c7b6f30d1f2a">
 
                 <com.google.android.material.textfield.TextInputEditText
                     android:id="@+id/fromInput"
@@ -211,7 +211,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="10dp"
-                android:hint="Кому (можно несколько через запятую)">
+                android:hint="@string/ui_acf71b795938">
 
                 <com.google.android.material.textfield.TextInputEditText
                     android:id="@+id/toInput"
@@ -226,7 +226,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="16dp"
-                android:text="Сохранить настройки" />
+                android:text="@string/ui_d3257f0c9ba3" />
 
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/testBtn"
@@ -234,7 +234,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="8dp"
-                android:text="Создать архив и отправить сейчас" />
+                android:text="@string/ui_db031e2e643e" />
 
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/shareBtn"
@@ -242,7 +242,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
                 android:layout_marginTop="8dp"
-                android:text="Отправить через почтовый клиент" />
+                android:text="@string/ui_57beb7219a61" />
 
             <TextView
                 android:id="@+id/statusLine"
@@ -259,7 +259,7 @@
                 android:layout_marginBottom="20dp"
                 android:textSize="11.5sp"
                 android:textColor="?android:attr/textColorSecondary"
-                android:text="Пароль хранится только в памяти этого приложения и используется исключительно для подключения к указанному SMTP-серверу. Для Яндекс/Gmail нужен «пароль приложения», а не обычный пароль. Плановая архивация выполняется системным планировщиком: точное время может сдвигаться, если телефон в глубоком энергосбережении." />
+                android:text="@string/ui_3e170e2e2bf9" />
         </LinearLayout>
     </ScrollView>
 </LinearLayout>

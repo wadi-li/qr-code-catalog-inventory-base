@@ -31,7 +31,7 @@ class EditActivity : AppCompatActivity() {
             if (code.isNotEmpty()) {
                 b.codeInput.setText(code)
                 val fmt = res.data?.getStringExtra(ScannerActivity.EXTRA_FORMAT) ?: ""
-                Toast.makeText(this, "Считано ($fmt): $code", Toast.LENGTH_SHORT).show()
+                Toast.makeText(this, tr(R.string.ui_e08a7dfb76bc, fmt, code), Toast.LENGTH_SHORT).show()
                 loadExistingByCode(code)
             }
         }
@@ -84,8 +84,8 @@ class EditActivity : AppCompatActivity() {
         b.commentInput.setText(item.comment)
         b.dateInput.setText(Fmt.human(if (item.createdAt > 0) item.createdAt else System.currentTimeMillis()))
         b.deleteBtn.visibility = if (item.id > 0) android.view.View.VISIBLE else android.view.View.GONE
-        b.toolbar.title = if (item.id > 0) "Изменение карточки" else "Новая карточка"
-        b.saveBtn.text = if (item.id > 0) "Сохранить изменения" else getString(R.string.save)
+        b.toolbar.title = if (item.id > 0) tr(R.string.ui_b1045cd83ccc) else tr(R.string.ui_250b568eb890)
+        b.saveBtn.text = if (item.id > 0) tr(R.string.ui_744cf2b21999) else getString(R.string.save)
     }
 
     /** Если код уже в базе — подтягиваем карточку для правки. */
@@ -95,7 +95,7 @@ class EditActivity : AppCompatActivity() {
         item = existing
         bind()
         refreshSuggestions()
-        Toast.makeText(this, "Код уже в базе — карточка открыта для правки", Toast.LENGTH_LONG).show()
+        Toast.makeText(this, tr(R.string.ui_64c1e3178890), Toast.LENGTH_LONG).show()
     }
 
     private fun fill(field: MaterialAutoCompleteTextView, values: List<String>) {
@@ -128,15 +128,15 @@ class EditActivity : AppCompatActivity() {
     private fun save() {
         val code = b.codeInput.text.toString().trim()
         val name = b.nameInput.text.toString().trim()
-        if (code.isEmpty()) { Toast.makeText(this, "Введите или отсканируйте код", Toast.LENGTH_SHORT).show(); return }
-        if (name.isEmpty()) { Toast.makeText(this, "Укажите название", Toast.LENGTH_SHORT).show(); return }
+        if (code.isEmpty()) { Toast.makeText(this, tr(R.string.ui_35b22f7ac4bc), Toast.LENGTH_SHORT).show(); return }
+        if (name.isEmpty()) { Toast.makeText(this, tr(R.string.ui_e45da69c3ec3), Toast.LENGTH_SHORT).show(); return }
 
         val clash = db.byCode(code)
         if (clash != null && clash.id != item.id) {
             AlertDialog.Builder(this)
-                .setTitle("Код уже есть в базе")
-                .setMessage("Код $code занят карточкой «${clash.name}». Обновить её данными из этой формы?")
-                .setPositiveButton("Обновить") { _, _ -> item.id = clash.id; item.createdAt = clash.createdAt; persist(code, name) }
+                .setTitle(tr(R.string.ui_585276dc44cd))
+                .setMessage(tr(R.string.ui_f7f7c2067ed6, code, clash.name))
+                .setPositiveButton(tr(R.string.ui_603e460bf59c)) { _, _ -> item.id = clash.id; item.createdAt = clash.createdAt; persist(code, name) }
                 .setNegativeButton(R.string.cancel, null)
                 .show()
             return
@@ -153,14 +153,14 @@ class EditActivity : AppCompatActivity() {
         item.comment = b.commentInput.text.toString().trim()
         db.save(item)
         setResult(Activity.RESULT_OK)
-        Toast.makeText(this, "Сохранено", Toast.LENGTH_SHORT).show()
+        Toast.makeText(this, tr(R.string.ui_2fe8f2fd7243), Toast.LENGTH_SHORT).show()
         finish()
     }
 
     private fun confirmDelete() {
         AlertDialog.Builder(this)
-            .setTitle("Удалить карточку?")
-            .setMessage("«${item.name}» (${item.code}) будет удалена из каталога.")
+            .setTitle(tr(R.string.ui_dc024c351e52))
+            .setMessage(tr(R.string.ui_65d01b49100d, item.name, item.code))
             .setPositiveButton(R.string.delete) { _, _ ->
                 db.delete(item.id)
                 setResult(Activity.RESULT_OK)

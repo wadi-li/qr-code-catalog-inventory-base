@@ -11,7 +11,7 @@
         android:layout_width="match_parent"
         android:layout_height="?attr/actionBarSize"
         app:navigationIcon="?attr/homeAsUpIndicator"
-        app:title="Карточка предмета" />
+        app:title="@string/ui_7cfbfe15712c" />
 
     <ScrollView
         android:layout_width="match_parent"
@@ -62,7 +62,7 @@
                 android:layout_marginBottom="10dp"
                 android:textSize="11.5sp"
                 android:textColor="?android:attr/textColorSecondary"
-                android:text="Считайте штрих-код или QR камерой либо введите номер вручную" />
+                android:text="@string/ui_4497f39b8414" />
 
             <com.google.android.material.textfield.TextInputLayout
                 style="@style/Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu"
@@ -167,7 +167,7 @@
                 android:layout_marginBottom="6dp"
                 android:textSize="11.5sp"
                 android:textColor="?android:attr/textColorSecondary"
-                android:text="Дата и время подставляются автоматически, нажмите для изменения" />
+                android:text="@string/ui_61d25aa0df33" />
 
             <com.google.android.material.button.MaterialButton
                 android:id="@+id/saveBtn"

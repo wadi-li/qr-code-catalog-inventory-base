@@ -48,8 +48,8 @@ class MainActivity : AppCompatActivity() {
         if (uri != null) {
             try {
                 contentResolver.openOutputStream(uri)?.use { it.write(Archive.csv(db.all()).toByteArray(Charsets.UTF_8)) }
-                toast("CSV сохранён")
-            } catch (e: Exception) { toast("Ошибка: ${e.message}") }
+                toast(tr(R.string.ui_a2a73c9d4d56))
+            } catch (e: Exception) { toast(tr(R.string.ui_1d59ac28af84, e.message)) }
         }
     }
 
@@ -76,7 +76,18 @@ class MainActivity : AppCompatActivity() {
         b.groupFilter.setOnClickListener { pickFilter(false) }
         b.sortBtn.setOnClickListener { pickSort() }
 
-        val donationItem = b.toolbar.menu.add("Поддержать разработку")
+        b.toolbar.menu.add(getString(R.string.language_label)).setOnMenuItemClickListener {
+            val tags = arrayOf("ru", "en", "fr", "es")
+            val names = arrayOf("Русский", "English", "Français", "Español")
+            AlertDialog.Builder(this).setTitle(R.string.language_label)
+                .setItems(names) { _, index ->
+                    androidx.appcompat.app.AppCompatDelegate.setApplicationLocales(
+                        androidx.core.os.LocaleListCompat.forLanguageTags(tags[index])
+                    )
+                }.show()
+            true
+        }
+        val donationItem = b.toolbar.menu.add(tr(R.string.ui_3b024cce3b59))
         donationItem.setOnMenuItemClickListener { showDonation(); true }
         b.toolbar.setOnMenuItemClickListener { mi ->
             when (mi.itemId) {
@@ -96,12 +107,14 @@ class MainActivity : AppCompatActivity() {
     private fun showDonation() {
         val content = android.webkit.WebView(this)
         val dialog = androidx.appcompat.app.AlertDialog.Builder(this)
-            .setView(content).setPositiveButton("Закрыть", null).create()
+            .setView(content).setPositiveButton(tr(R.string.ui_a7a4033657e8), null).create()
         dialog.setOnDismissListener {
             (content.parent as? android.view.ViewGroup)?.removeView(content)
             content.destroy()
         }
-        content.loadUrl("file:///android_asset/wadi-donation.html")
+        val language = resources.configuration.locales[0].language
+        val suffix = if (language in listOf("en", "fr", "es")) "-$language" else ""
+        content.loadUrl("file:///android_asset/wadi-donation$suffix.html")
         dialog.show()
     }
 
@@ -121,22 +134,23 @@ class MainActivity : AppCompatActivity() {
         val items = db.search(q, filterType, filterGroup, prefs.sortMode)
         adapter.submit(items)
         val total = db.count()
-        b.countLine.text = if (items.size == total) "$total записей в каталоге" else "${items.size} из $total записей"
-        b.typeFilter.text = if (filterType.isBlank()) "Тип: все" else "Тип: $filterType"
-        b.groupFilter.text = if (filterGroup.isBlank()) "Группа: все" else "Группа: $filterGroup"
+        b.countLine.text = if (items.size == total) tr(R.string.ui_9b88714d4328, total) else tr(R.string.ui_e03b6b335946, items.size, total)
+        b.typeFilter.text = if (filterType.isBlank()) tr(R.string.ui_e756fd37994c) else tr(R.string.ui_51613c5e9f8d, filterType)
+        b.groupFilter.text = if (filterGroup.isBlank()) tr(R.string.ui_52fa085382e1) else tr(R.string.ui_d579afbf9e77, filterGroup)
+        b.emptyIllustration.visibility = if (total == 0) View.VISIBLE else View.GONE
         val empty = items.isEmpty()
         b.emptyView.visibility = if (empty) View.VISIBLE else View.GONE
         b.list.visibility = if (empty) View.GONE else View.VISIBLE
         b.emptyView.text = if (total == 0)
-            "Записей нет. Нажмите «Сканировать», чтобы считать код бирки, или «+» для ручного ввода."
-        else "По запросу ничего не найдено."
+            tr(R.string.ui_0e3d0be95dbd)
+        else tr(R.string.ui_c6dae0f3a7e1)
     }
 
     private fun pickFilter(isType: Boolean) {
         val values = db.distinct(if (isType) "type" else "grp")
         val anchor = if (isType) b.typeFilter else b.groupFilter
         val menu = PopupMenu(this, anchor)
-        menu.menu.add(0, 0, 0, if (isType) "Все типы" else "Все группы")
+        menu.menu.add(0, 0, 0, if (isType) tr(R.string.ui_19161353d3bf) else tr(R.string.ui_d71b0c68713c))
         values.forEachIndexed { i, v -> menu.menu.add(0, i + 1, i + 1, v) }
         menu.setOnMenuItemClickListener { mi ->
             val v = if (mi.itemId == 0) "" else values[mi.itemId - 1]
@@ -147,7 +161,7 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun pickSort() {
-        val labels = listOf("По дате (новые сверху)" to "date", "По коду" to "code", "По названию" to "name", "По каталогу (Тип→Группа→…)" to "path")
+        val labels = listOf(tr(R.string.ui_3a4bd7004eeb) to "date", tr(R.string.ui_4e9cb648b348) to "code", tr(R.string.ui_ca87c2180268) to "name", tr(R.string.ui_cf5a862ecddb) to "path")
         val menu = PopupMenu(this, b.sortBtn)
         labels.forEachIndexed { i, p -> menu.menu.add(0, i, i, p.first) }
         menu.setOnMenuItemClickListener { mi -> prefs.sortMode = labels[mi.itemId].second; reload(); true }
@@ -155,10 +169,10 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun pickTheme() {
-        val opts = arrayOf("Как на устройстве", "Светлая", "Тёмная")
+        val opts = arrayOf(tr(R.string.ui_3501f79e8c68), tr(R.string.ui_f0cd3a603372), tr(R.string.ui_1eecfcaa7bdb))
         val keys = arrayOf("system", "light", "dark")
         AlertDialog.Builder(this)
-            .setTitle("Тема оформления")
+            .setTitle(tr(R.string.ui_be8dc4f53d3f))
             .setSingleChoiceItems(opts, keys.indexOf(prefs.theme).coerceAtLeast(0)) { d, which ->
                 prefs.theme = keys[which]; prefs.applyTheme(); d.dismiss()
             }
@@ -167,20 +181,20 @@ class MainActivity : AppCompatActivity() {
     }
 
     private fun archiveNow(withEmail: Boolean) {
-        toast(if (withEmail) "Создаю архив и отправляю…" else "Создаю архив…")
+        toast(if (withEmail) tr(R.string.ui_10ecc848ee59) else tr(R.string.ui_4cc4343a6b2e))
         thread {
             try {
                 val f = Archive.build(this)
-                var msg = "Архив создан: ${f.name} (${f.length() / 1024} КБ)"
+                var msg = tr(R.string.ui_51f4490db072, f.name, f.length() / 1024)
                 if (withEmail) {
                     Archive.sendByEmail(this, f)
-                    msg += "\nОтправлен на ${prefs.mailTo}"
+                    msg += tr(R.string.ui_60ac7a960eba, prefs.mailTo)
                 }
                 prefs.lastArchiveAt = System.currentTimeMillis()
                 prefs.lastArchiveInfo = msg.replace("\n", ", ")
                 runOnUiThread { toast(msg) }
             } catch (e: Exception) {
-                runOnUiThread { toast("Ошибка: ${e.message}") }
+                runOnUiThread { toast(tr(R.string.ui_1d59ac28af84, e.message)) }
             }
         }
     }
@@ -194,14 +208,14 @@ class MainActivity : AppCompatActivity() {
                 val intent = Intent(Intent.ACTION_SEND).apply {
                     type = "application/zip"
                     putExtra(Intent.EXTRA_STREAM, uri)
-                    putExtra(Intent.EXTRA_SUBJECT, "Архив каталога предметов ${Fmt.human(System.currentTimeMillis())}")
-                    putExtra(Intent.EXTRA_TEXT, "Записей: ${db.count()}")
+                    putExtra(Intent.EXTRA_SUBJECT, tr(R.string.ui_402a2cf24507, Fmt.human(System.currentTimeMillis())))
+                    putExtra(Intent.EXTRA_TEXT, tr(R.string.ui_faad90a81c55, db.count()))
                     if (prefs.mailTo.isNotBlank()) putExtra(Intent.EXTRA_EMAIL, arrayOf(prefs.mailTo))
                     addFlags(Intent.FLAG_GRANT_READ_URI_PERMISSION)
                 }
-                runOnUiThread { startActivity(Intent.createChooser(intent, "Отправить архив")) }
+                runOnUiThread { startActivity(Intent.createChooser(intent, tr(R.string.ui_1d3cc2513baf))) }
             } catch (e: Exception) {
-                runOnUiThread { toast("Ошибка: ${e.message}") }
+                runOnUiThread { toast(tr(R.string.ui_1d59ac28af84, e.message)) }
             }
         }
     }
@@ -210,21 +224,21 @@ class MainActivity : AppCompatActivity() {
         try {
             val text = contentResolver.openInputStream(uri)?.bufferedReader()?.use { it.readText() } ?: return
             val items = Archive.parse(text)
-            if (items.isEmpty()) { toast("В файле нет записей"); return }
+            if (items.isEmpty()) { toast(tr(R.string.ui_20f5bb021a56)); return }
             AlertDialog.Builder(this)
-                .setTitle("Восстановление из файла")
-                .setMessage("Найдено записей: ${items.size}. В базе сейчас: ${db.count()}.\n\n" +
-                        "«Объединить» — обновит совпадающие по коду и добавит новые.\n" +
-                        "«Заменить» — очистит базу и запишет только импортируемое.")
-                .setPositiveButton("Объединить") { _, _ ->
-                    toast("Импортировано: ${db.import(items, false)}"); reload()
+                .setTitle(tr(R.string.ui_6ff0c6010677))
+                .setMessage(tr(R.string.ui_ada8b16c8250, items.size, db.count()) +
+                        tr(R.string.ui_a0fc43420374) +
+                        tr(R.string.ui_140778382070))
+                .setPositiveButton(tr(R.string.ui_8f27f05ca87a)) { _, _ ->
+                    toast(tr(R.string.ui_4bf0a90320b3, db.import(items, false))); reload()
                 }
-                .setNeutralButton("Заменить") { _, _ ->
-                    toast("Импортировано: ${db.import(items, true)}"); reload()
+                .setNeutralButton(tr(R.string.ui_c20163fda193)) { _, _ ->
+                    toast(tr(R.string.ui_1ec8bc3959fa, db.import(items, true))); reload()
                 }
                 .setNegativeButton(R.string.cancel, null)
                 .show()
-        } catch (e: Exception) { toast("Ошибка чтения: ${e.message}") }
+        } catch (e: Exception) { toast(tr(R.string.ui_9f8116a8d34b, e.message)) }
     }
 
     // ---------- список ----------
@@ -244,9 +258,9 @@ class MainActivity : AppCompatActivity() {
         override fun onBindViewHolder(h: VH, pos: Int) {
             val it = data[pos]
             h.v.rowCode.text = it.code
-            h.v.rowName.text = it.name.ifBlank { "(без названия)" }
+            h.v.rowName.text = it.name.ifBlank { tr(R.string.ui_f219a3639ba5) }
             h.v.rowPath.text = listOf(it.type, it.group, it.subgroup).filter { s -> s.isNotBlank() }
-                .joinToString(" › ").ifBlank { "категории не заданы" }
+                .joinToString(" › ").ifBlank { tr(R.string.ui_cc1ee7c7d09c) }
             h.v.rowComment.visibility = if (it.comment.isBlank()) View.GONE else View.VISIBLE
             h.v.rowComment.text = it.comment
             h.v.rowDate.text = Fmt.human(it.createdAt)
@@ -254,16 +268,16 @@ class MainActivity : AppCompatActivity() {
             h.v.root.setOnLongClickListener { _ ->
                 AlertDialog.Builder(this@MainActivity)
                     .setTitle(it.code)
-                    .setItems(arrayOf("Изменить", "Копировать код", "Удалить")) { _, which ->
+                    .setItems(arrayOf(tr(R.string.ui_b8b151d41743), tr(R.string.ui_fbec5a421d3e), tr(R.string.ui_be99b1361201))) { _, which ->
                         when (which) {
                             0 -> openEditor(it.id, "")
                             1 -> {
                                 val cm = getSystemService(CLIPBOARD_SERVICE) as android.content.ClipboardManager
                                 cm.setPrimaryClip(android.content.ClipData.newPlainText("code", it.code))
-                                toast("Код скопирован")
+                                toast(tr(R.string.ui_f2fd139eb7c9))
                             }
                             2 -> {
-                                db.delete(it.id); reload(); toast("Удалено")
+                                db.delete(it.id); reload(); toast(tr(R.string.ui_abe1c977b5fa))
                             }
                         }
                     }.show()
