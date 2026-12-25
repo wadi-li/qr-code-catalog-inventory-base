@@ -27,12 +27,11 @@
             <LinearLayout
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:orientation="horizontal">
+                android:orientation="vertical">
 
                 <com.google.android.material.textfield.TextInputLayout
                     style="@style/Widget.Material3.TextInputLayout.OutlinedBox"
-                    android:layout_width="0dp"
-                    android:layout_weight="1"
+                    android:layout_width="match_parent"
                     android:layout_height="wrap_content"
                     android:hint="@string/code">
 
@@ -46,14 +45,28 @@
                         android:maxLines="1" />
                 </com.google.android.material.textfield.TextInputLayout>
 
-                <com.google.android.material.button.MaterialButton
-                    android:id="@+id/scanBtn"
-                    style="@style/Widget.Material3.Button.IconButton.Filled"
-                    android:layout_width="wrap_content"
-                    android:layout_height="56dp"
-                    android:layout_marginStart="8dp"
-                    android:contentDescription="@string/scan"
-                    app:icon="@drawable/ic_scan" />
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <com.google.android.material.button.MaterialButton
+                        android:id="@+id/scanBtn"
+                        style="@style/Widget.Material3.Button.OutlinedButton"
+                        android:layout_width="wrap_content"
+                        android:layout_height="48dp"
+                        android:text="@string/scan"
+                        app:icon="@drawable/ic_scan" />
+
+                    <ImageView
+                        android:layout_width="96dp"
+                        android:layout_height="46dp"
+                        android:layout_marginStart="8dp"
+                        android:scaleType="fitCenter"
+                        android:contentDescription="@string/barcode_illustration"
+                        android:src="@drawable/barcode_label" />
+                </LinearLayout>
             </LinearLayout>
 
             <TextView
