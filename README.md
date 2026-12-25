@@ -7,7 +7,7 @@
   </p>
   <p>Android 7.0+ · Многоязычная отладочная сборка</p>
   <p><a href="https://wadi-li.github.io/qr-code-catalog-inventory-base/">Веб-версия</a> · <a href="https://github.com/wadi-li/qr-code-catalog-inventory-base/tree/main/android">Исходный код Android</a> · <a href="https://github.com/wadi-li/qr-code-catalog-inventory-base/releases">Все релизы</a></p>
-  <p><img src="assets/barcode-label.jpg" alt="Фотография штрихкода на бирке предмета" width="420"></p>
+  <p><img src="assets/barcode-label-clean.png" alt="Фотография штрихкода на бирке предмета" width="220"></p>
 </div>
 
 ---
