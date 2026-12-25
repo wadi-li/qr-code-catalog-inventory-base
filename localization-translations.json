@@ -1,0 +1,997 @@
+{
+  "Тип › Группа › Подгруппа": {
+    "en": "Type › Group › Subgroup",
+    "fr": "Type › Groupe › Sous-groupe",
+    "es": "Tipo › Grupo › Subgrupo"
+  },
+  "Камера недоступна: ${e.message}": {
+    "en": "Camera unavailable: ${e.message}",
+    "fr": "Caméra indisponible : ${e.message}",
+    "es": "Cámara no disponible: ${e.message}"
+  },
+  "Раз в месяц (30 дней)": {
+    "en": "Once a month (30 days)",
+    "fr": "Une fois par mois (30 jours)",
+    "es": "Una vez al mes (30 días)"
+  },
+  "Настройки сохранены": {
+    "en": "Settings saved",
+    "fr": "Paramètres enregistrés",
+    "es": "Configuración guardada"
+  },
+  "Считано ($fmt): $code": {
+    "en": "Read ($fmt): $code",
+    "fr": "Lecture ($fmt) : $code",
+    "es": "Leer ($fmt): $code"
+  },
+  "Тема": {
+    "en": "Theme",
+    "fr": "Thème",
+    "es": "Tema"
+  },
+  "Сохранить": {
+    "en": "Save",
+    "fr": "Sauvegarder",
+    "es": "Ahorrar"
+  },
+  "Все типы": {
+    "en": "All types",
+    "fr": "Tous types",
+    "es": "Todos los tipos"
+  },
+  "Сканировать камерой": {
+    "en": "Scan with camera",
+    "fr": "Numériser avec l'appareil photo",
+    "es": "Escanear con cámara"
+  },
+  "ОК": {
+    "en": "OK",
+    "fr": "D'ACCORD",
+    "es": "DE ACUERDO"
+  },
+  "Код уже в базе — карточка открыта для правки": {
+    "en": "The code is already in the database - the card is open for editing",
+    "fr": "Le code est déjà dans la base de données - la carte est ouverte pour modification",
+    "es": "El código ya está en la base de datos: la tarjeta está abierta para editarla"
+  },
+  "Перечисление средств не является оплатой товаров, работ, услуг или программных лицензий и не предусматривает встречных обязательств.": {
+    "en": "The transfer of funds does not constitute payment for goods, works, services or software licenses and does not provide for counter-obligations.",
+    "fr": "Le transfert de fonds ne constitue pas le paiement de biens, travaux, services ou licences de logiciels et ne prévoit pas de contre-obligations.",
+    "es": "La transferencia de fondos no constituye pago de bienes, obras, servicios o licencias de software y no prevé contraobligaciones."
+  },
+  "Название": {
+    "en": "Name",
+    "fr": "Nom",
+    "es": "Nombre"
+  },
+  "Записей нет. Нажмите «Сканировать», чтобы считать код бирки, или «+» для ручного ввода.": {
+    "en": "There are no entries. Click \"Scan\" to read the tag code, or \"+\" to enter manually.",
+    "fr": "Il n'y a aucune entrée. Cliquez sur \"Scan\" pour lire le code de la balise ou sur \"+\" pour le saisir manuellement.",
+    "es": "No hay entradas. Haga clic en \"Escanear\" para leer el código de etiqueta o en \"+\" para ingresarlo manualmente."
+  },
+  "Восстановить из файла": {
+    "en": "Recover from file",
+    "fr": "Récupérer à partir d'un fichier",
+    "es": "recuperar del archivo"
+  },
+  "По коду": {
+    "en": "By code",
+    "fr": "Par code",
+    "es": "Por código"
+  },
+  "ошибка SMTP": {
+    "en": "SMTP error",
+    "fr": "Erreur SMTP",
+    "es": "Error SMTP"
+  },
+  "Добровольно · Безвозмездно · Без обязательств": {
+    "en": "Voluntary · Free · No obligation",
+    "fr": "Volontaire · Gratuit · Sans engagement",
+    "es": "Voluntario · Gratis · Sin compromiso"
+  },
+  "Выключено": {
+    "en": "Off",
+    "fr": "Désactivé",
+    "es": "Apagado"
+  },
+  "Архив создан: ${f.name} (${f.length() / 1024} КБ)": {
+    "en": "Archive created by: ${f.name} (${f.length() / 1024} KB)",
+    "fr": "Archive créée par : ${f.name} (${f.length() / 1024} Ko)",
+    "es": "Archivo creado por: ${f.name} (${f.length() / 1024} KB)"
+  },
+  "Обновить": {
+    "en": "Update",
+    "fr": "Mise à jour",
+    "es": "Actualizar"
+  },
+  "Отправка архива на e-mail (SMTP)": {
+    "en": "Sending an archive by e-mail (SMTP)",
+    "fr": "Envoi d'une archive par e-mail (SMTP)",
+    "es": "Envío de un archivo por correo electrónico (SMTP)"
+  },
+  "Сканировать": {
+    "en": "Scan",
+    "fr": "Scanner",
+    "es": "Escanear"
+  },
+  "И скачивать, и отправлять": {
+    "en": "And download and send",
+    "fr": "Et téléchargez et envoyez",
+    "es": "Y descargar y enviar"
+  },
+  "Тема оформления": {
+    "en": "Appearance",
+    "fr": "Apparence",
+    "es": "Apariencia"
+  },
+  "Сканирование кода": {
+    "en": "Scan code",
+    "fr": "Scanner le code",
+    "es": "código de escaneo"
+  },
+  "Введите номер": {
+    "en": "Enter number",
+    "fr": "Entrez le numéro",
+    "es": "Introduzca el número"
+  },
+  "CSV сохранён": {
+    "en": "CSV saved",
+    "fr": "CSV enregistré",
+    "es": "CSV guardado"
+  },
+  "Карточка предмета": {
+    "en": "Item card",
+    "fr": "Fiche article",
+    "es": "Tarjeta de artículo"
+  },
+  "Каждые 6 часов": {
+    "en": "Every 6 hours",
+    "fr": "Toutes les 6 heures",
+    "es": "Cada 6 horas"
+  },
+  "Каталог предметов — учёт по кодам": {
+    "en": "Catalog of items - accounting by codes",
+    "fr": "Catalogue d'articles - comptabilité par codes",
+    "es": "Catálogo de artículos - contabilidad por códigos"
+  },
+  "QR-код для поддержки разработки через Т-Банк": {
+    "en": "QR code to support development through T-Bank",
+    "fr": "Code QR pour soutenir le développement via T-Bank",
+    "es": "Código QR para apoyar el desarrollo a través de T-Bank"
+  },
+  "Фильтр: Тип": {
+    "en": "Filter: Type",
+    "fr": "Filtrer : Type",
+    "es": "Filtro: Tipo"
+  },
+  "Все программные продукты, инженерные калькуляторы и утилиты предоставляются бесплатно.": {
+    "en": "All software products, engineering calculators and utilities are provided free of charge.",
+    "fr": "Tous les produits logiciels, calculatrices d'ingénierie et utilitaires sont fournis gratuitement.",
+    "es": "Todos los productos de software, calculadoras de ingeniería y utilidades se proporcionan de forma gratuita."
+  },
+  "Средства направляются на развитие проектов, разработку новых инструментов, тестирование, поддержку и обновление программного обеспечения.": {
+    "en": "Funds are used to develop projects, develop new tools, test, support and update software.",
+    "fr": "Les fonds sont utilisés pour développer des projets, développer de nouveaux outils, tester, prendre en charge et mettre à jour des logiciels.",
+    "es": "Los fondos se utilizan para desarrollar proyectos, desarrollar nuevas herramientas, probar, respaldar y actualizar software."
+  },
+  ", отправлен на ${p.mailTo}": {
+    "en": ", sent to ${p.mailTo}",
+    "fr": ", envoyé à ${p.mailTo}",
+    "es": ", enviado a ${p.mailTo}"
+  },
+  "QR-код поддержки через Т-Банк": {
+    "en": "QR code for support via T-Bank",
+    "fr": "Code QR pour l'assistance via T-Bank",
+    "es": "Código QR para soporte a través de T-Bank"
+  },
+  "плановая архивация выключена": {
+    "en": "scheduled archiving is disabled",
+    "fr": "l'archivage programmé est désactivé",
+    "es": "el archivado programado está deshabilitado"
+  },
+  "Тип: $filterType": {
+    "en": "Type: $filterType",
+    "fr": "Type : $filterType",
+    "es": "Tipo: $filterType"
+  },
+  "Удалить": {
+    "en": "Delete",
+    "fr": "Supprimer",
+    "es": "Eliminar"
+  },
+  "Свой период, часов (0 — выключить)": {
+    "en": "Custom period, hours (0 - turn off)",
+    "fr": "Période personnalisée, heures (0 - éteindre)",
+    "es": "Período personalizado, horas (0 - apagar)"
+  },
+  "необязательно": {
+    "en": "optional",
+    "fr": "facultatif",
+    "es": "opcional"
+  },
+  "Код": {
+    "en": "Code",
+    "fr": "Code",
+    "es": "Código"
+  },
+  "По запросу ничего не найдено.": {
+    "en": "No results found for your request.",
+    "fr": "Aucun résultat trouvé pour votre demande.",
+    "es": "No se encontraron resultados para su solicitud."
+  },
+  "Каждые 12 часов": {
+    "en": "Every 12 hours",
+    "fr": "Toutes les 12 heures",
+    "es": "Cada 12 horas"
+  },
+  "Тип": {
+    "en": "Type",
+    "fr": "Type",
+    "es": "Tipo"
+  },
+  "Сохранить CSV": {
+    "en": "Save CSV",
+    "fr": "Enregistrer au format CSV",
+    "es": "Guardar CSV"
+  },
+  "Отправить архив": {
+    "en": "Send archive",
+    "fr": "Envoyer les archives",
+    "es": "Enviar archivo"
+  },
+  "0 записей": {
+    "en": "0 entries",
+    "fr": "0 entrées",
+    "es": "0 entradas"
+  },
+  "Пример штрихкода на бирке предмета": {
+    "en": "Example of a barcode on an item tag",
+    "fr": "Exemple de code-barres sur une étiquette d'article",
+    "es": "Ejemplo de código de barras en la etiqueta de un artículo"
+  },
+  "Введите или отсканируйте код": {
+    "en": "Enter or scan the code",
+    "fr": "Entrez ou scannez le code",
+    "es": "Introduce o escanea el código"
+  },
+  "Архив создан: ${f.name}": {
+    "en": "Archive created by: ${f.name}",
+    "fr": "Archive créée par : ${f.name}",
+    "es": "Archivo creado por: ${f.name}"
+  },
+  "Ввести вручную": {
+    "en": "Enter manually",
+    "fr": "Saisir manuellement",
+    "es": "Introducir manualmente"
+  },
+  "Раз в неделю": {
+    "en": "Once a week",
+    "fr": "Une fois par semaine",
+    "es": "Una vez a la semana"
+  },
+  "Сортировка": {
+    "en": "Sorting",
+    "fr": "Tri",
+    "es": "Clasificación"
+  },
+  "Из браузера нельзя подключиться к SMTP напрямую, поэтому автоматическая отправка идёт через EmailJS (в шаблон подставляются": {
+    "en": "It is not possible to connect to SMTP directly from the browser, so automatic sending is done via EmailJS (they are inserted into the template",
+    "fr": "Il n'est pas possible de se connecter au SMTP directement depuis le navigateur, donc l'envoi automatique se fait via EmailJS (ils sont insérés dans le template",
+    "es": "No es posible conectarse a SMTP directamente desde el navegador, por lo que el envío automático se realiza mediante EmailJS (se insertan en la plantilla"
+  },
+  "Способ": {
+    "en": "Way",
+    "fr": "Chemin",
+    "es": "Forma"
+  },
+  "(без названия)": {
+    "en": "(untitled)",
+    "fr": "(sans titre)",
+    "es": "(intitulado)"
+  },
+  "Раз в сутки": {
+    "en": "Once a day",
+    "fr": "Une fois par jour",
+    "es": "Una vez al dia"
+  },
+  "например: Электроника": {
+    "en": "for example: Electronics",
+    "fr": "par exemple : électronique",
+    "es": "por ejemplo: electrónica"
+  },
+  "Отмена": {
+    "en": "Cancel",
+    "fr": "Annuler",
+    "es": "Cancelar"
+  },
+  "Плановый архив каталога": {
+    "en": "Planned catalog archive",
+    "fr": "Archives de catalogue prévues",
+    "es": "Archivo de catálogo planificado"
+  },
+  "Логин (полный адрес)": {
+    "en": "Login (full address)",
+    "fr": "Connexion (adresse complète)",
+    "es": "Iniciar sesión (dirección completa)"
+  },
+  "Хранить архивов на устройстве, шт.": {
+    "en": "Store archives on the device, pcs.",
+    "fr": "Stockez les archives sur l'appareil, pcs.",
+    "es": "Almacene archivos en el dispositivo, uds."
+  },
+  "Группа: все": {
+    "en": "Group: everyone",
+    "fr": "Groupe : tout le monde",
+    "es": "grupo: todos"
+  },
+  "Группа: $filterGroup": {
+    "en": "Group: $filterGroup",
+    "fr": "Groupe: $filterGroup",
+    "es": "Grupo: $filterGroup"
+  },
+  ", ошибка отправки: ${e.message}": {
+    "en": ", send error: ${e.message}",
+    "fr": ", envoyer l'erreur : ${e.message}",
+    "es": ", enviar error: ${e.message}"
+  },
+  "\\nПоследний архив: ${Fmt.human(p.lastArchiveAt)}\\n${p.lastArchiveInfo}": {
+    "en": "\\nLatest archive: ${Fmt.human(p.lastArchiveAt)}\\n${p.lastArchiveInfo}",
+    "fr": "\\nDernière archive : ${Fmt.human(p.lastArchiveAt)}\\n${p.lastArchiveInfo}",
+    "es": "\\nÚltimo archivo: ${Fmt.human(p.lastArchiveAt)}\\n${p.lastArchiveInfo}"
+  },
+  "Поиск: код, название, комментарий, категории": {
+    "en": "Search: code, title, comment, categories",
+    "fr": "Recherche : code, titre, commentaire, catégories",
+    "es": "Buscar: código, título, comentario, categorías"
+  },
+  "По названию": {
+    "en": "By name",
+    "fr": "Par nom",
+    "es": "Por nombre"
+  },
+  "Поделиться архивом (почта, мессенджер)": {
+    "en": "Share archive (mail, messenger)",
+    "fr": "Partager l'archive (mail, messagerie)",
+    "es": "Compartir archivo (correo, messenger)"
+  },
+  "Ошибка чтения: ${e.message}": {
+    "en": "Read error: ${e.message}",
+    "fr": "Erreur de lecture : ${e.message}",
+    "es": "Error de lectura: ${e.message}"
+  },
+  "Объединить": {
+    "en": "Merge",
+    "fr": "Fusionner",
+    "es": "Unir"
+  },
+  "Копировать код": {
+    "en": "Copy code",
+    "fr": "Copier le code",
+    "es": "Copiar código"
+  },
+  "Скачать архив (ZIP: JSON+CSV)": {
+    "en": "Download archive (ZIP: JSON+CSV)",
+    "fr": "Télécharger l'archive (ZIP : JSON+CSV)",
+    "es": "Descargar archivo (ZIP: JSON+CSV)"
+  },
+  "Свой период": {
+    "en": "Your period",
+    "fr": "Vos règles",
+    "es": "tu periodo"
+  },
+  "JSON-формат совместим с Android-приложением: архив из телефона восстанавливается здесь и наоборот. CSV — разделитель «;», UTF-8 с BOM, открывается в Excel двойным щелчком.": {
+    "en": "The JSON format is compatible with the Android application: the archive from the phone is restored here and vice versa. CSV - \";\" delimiter, UTF-8 with BOM, opens in Excel by double clicking.",
+    "fr": "Le format JSON est compatible avec l'application Android : l'archive du téléphone est ici restaurée et vice versa. CSV-\";\" le délimiteur, UTF-8 avec BOM, s'ouvre dans Excel en double-cliquant.",
+    "es": "El formato JSON es compatible con la aplicación de Android: aquí se restaura el archivo del teléfono y viceversa. CSV - \";\" delimitador, UTF-8 con BOM, se abre en Excel haciendo doble clic."
+  },
+  "Отправлять на e-mail": {
+    "en": "Send by email",
+    "fr": "Envoyer par email",
+    "es": "Enviar por correo electrónico"
+  },
+  "\\nОтправлен на ${prefs.mailTo}": {
+    "en": "\\nSent to ${prefs.mailTo}",
+    "fr": "\\nEnvoyé à ${prefs.mailTo}",
+    "es": "\\nEnviado a ${prefs.mailTo}"
+  },
+  "Только JSON": {
+    "en": "JSON only",
+    "fr": "JSON uniquement",
+    "es": "Sólo JSON"
+  },
+  "Отправить архив сейчас": {
+    "en": "Send archive now",
+    "fr": "Envoyer l'archive maintenant",
+    "es": "Enviar archivo ahora"
+  },
+  "Свой период: ${p.periodHours} ч": {
+    "en": "Own period: ${p.periodHours} h",
+    "fr": "Période propre : ${p.periodHours} h",
+    "es": "Período propio: ${p.periodHours} h"
+  },
+  "). Вариант «Почтовый клиент» готовит письмо в вашей почтовой программе, файл архива нужно приложить вручную — он уже скачан. Для полностью автономной отправки с вложением используйте Android-приложение (SMTP).": {
+    "en": "). The “Mail Client” option prepares a letter in your mail program; the archive file must be attached manually - it has already been downloaded. For completely offline sending with an attachment, use the Android app (SMTP).",
+    "fr": "). L'option « Mail Client » prépare une lettre dans votre programme de messagerie ; le fichier d'archive doit être joint manuellement - il a déjà été téléchargé. Pour un envoi complètement hors ligne avec une pièce jointe, utilisez l'application Android (SMTP).",
+    "es": "). La opción “Cliente de correo” prepara una carta en su programa de correo; el archivo debe adjuntarse manualmente; ya se ha descargado. Para enviar un archivo adjunto completamente sin conexión, utilice la aplicación de Android (SMTP)."
+  },
+  "Поддержать через Т-Банк": {
+    "en": "Support via T-Bank",
+    "fr": "Assistance via T-Bank",
+    "es": "Soporte a través de T-Bank"
+  },
+  "Кому": {
+    "en": "To whom",
+    "fr": "À qui",
+    "es": "A quien"
+  },
+  "\\nАрхивов ещё не было": {
+    "en": "\\nThere were no archives yet",
+    "fr": "\\nIl n'y avait pas encore d'archives",
+    "es": "\\nAún no había archivos"
+  },
+  "Создаю архив и отправляю…": {
+    "en": "I create an archive and send...",
+    "fr": "Je crée une archive et j'envoie...",
+    "es": "Creo un archivo y envío..."
+  },
+  "Очистить базу": {
+    "en": "Clear database",
+    "fr": "Effacer la base de données",
+    "es": "Borrar base de datos"
+  },
+  "Сохранить изменения": {
+    "en": "Save changes",
+    "fr": "Enregistrer les modifications",
+    "es": "Guardar cambios"
+  },
+  "Ошибка архивации": {
+    "en": "Archive error",
+    "fr": "Erreur d'archivage",
+    "es": "Error de archivo"
+  },
+  "Подгруппа": {
+    "en": "Subgroup",
+    "fr": "Sous-groupe",
+    "es": "Subgrupo"
+  },
+  "Как в системе": {
+    "en": "As in the system",
+    "fr": "Comme dans le système",
+    "es": "Como en el sistema"
+  },
+  "Ошибка: ${e.message}": {
+    "en": "Error: ${e.message}",
+    "fr": "Erreur : ${e.message}",
+    "es": "Error: ${e.message}"
+  },
+  "Сохранено": {
+    "en": "Saved",
+    "fr": "Enregistré",
+    "es": "Guardado"
+  },
+  "Тип → Группа → Подгруппа → Название → Комментарий · данные хранятся локально в этом браузере": {
+    "en": "Type → Group → Subgroup → Title → Comment · data is stored locally in this browser",
+    "fr": "Type → Groupe → Sous-groupe → Titre → Commentaire · les données sont stockées localement dans ce navigateur",
+    "es": "Tipo → Grupo → Subgrupo → Título → Comentario · los datos se almacenan localmente en este navegador"
+  },
+  "Период, часов (0 — выключено)": {
+    "en": "Period, hours (0 - disabled)",
+    "fr": "Période, heures (0 - désactivé)",
+    "es": "Periodo, horas (0 - deshabilitado)"
+  },
+  "неизвестная ошибка": {
+    "en": "unknown error",
+    "fr": "erreur inconnue",
+    "es": "error desconocido"
+  },
+  "Дата и время": {
+    "en": "Date and time",
+    "fr": "Date et heure",
+    "es": "Fecha y hora"
+  },
+  "Скачивать файл архива": {
+    "en": "Download archive file",
+    "fr": "Télécharger le fichier d'archive",
+    "es": "Descargar archivo comprimido"
+  },
+  "Раз в 3 дня": {
+    "en": "Once every 3 days",
+    "fr": "Une fois tous les 3 jours",
+    "es": "Una vez cada 3 días"
+  },
+  "SMTP-сервер (напр. smtp.yandex.ru)": {
+    "en": "SMTP server (eg smtp.yandex.ru)",
+    "fr": "Serveur SMTP (par exemple smtp.yandex.ru)",
+    "es": "Servidor SMTP (por ejemplo, smtp.yandex.ru)"
+  },
+  "категории не заданы": {
+    "en": "categories not specified",
+    "fr": "catégories non précisées",
+    "es": "categorías no especificadas"
+  },
+  "Создаю архив…": {
+    "en": "I'm creating an archive...",
+    "fr": "Je crée une archive...",
+    "es": "Estoy creando un archivo..."
+  },
+  "Импортировано: ${db.import(items, false)}": {
+    "en": "Imported: ${db.import(items, false)}",
+    "fr": "Importé : ${db.import(items, false)}",
+    "es": "Importado: ${db.import(items, false)}"
+  },
+  "Сохранить настройки": {
+    "en": "Save settings",
+    "fr": "Enregistrer les paramètres",
+    "es": "Guardar configuración"
+  },
+  "Поддержать разработку": {
+    "en": "Support development",
+    "fr": "Accompagner le développement",
+    "es": "Apoyar el desarrollo"
+  },
+  "Архив создан, письмо не ушло": {
+    "en": "The archive was created, the letter was not sent",
+    "fr": "L'archive a été créée, la lettre n'a pas été envoyée",
+    "es": "Se creó el archivo, la carta no fue enviada."
+  },
+  "Добавить": {
+    "en": "Add",
+    "fr": "Ajouter",
+    "es": "Añadir"
+  },
+  "Плановая архивация": {
+    "en": "Scheduled archiving",
+    "fr": "Archivage programmé",
+    "es": "Archivado programado"
+  },
+  "Спасибо за поддержку!": {
+    "en": "Thanks for support!",
+    "fr": "Merci pour votre soutien !",
+    "es": "¡Gracias por el apoyo!"
+  },
+  "Отправлять архив автоматически": {
+    "en": "Send archive automatically",
+    "fr": "Envoyer l'archive automatiquement",
+    "es": "Enviar archivo automáticamente"
+  },
+  "Наведите код на камеру…": {
+    "en": "Point the code at the camera...",
+    "fr": "Pointez le code vers la caméra...",
+    "es": "Apunta el código a la cámara..."
+  },
+  "все": {
+    "en": "All",
+    "fr": "Tous",
+    "es": "Todo"
+  },
+  "100 ₽ · 300 ₽ · 500 ₽ · 1000 ₽ · Любая сумма": {
+    "en": "100 ₽ 300 ₽ 500 ₽ 1000 ₽ Any amount",
+    "fr": "100 ₽ 300 ₽ 500 ₽ 1 000 ₽ N'importe quel montant",
+    "es": "100 ₽ 300 ₽ 500 ₽ 1000 ₽ Cualquier cantidad"
+  },
+  "Светлая": {
+    "en": "Light",
+    "fr": "Clair",
+    "es": "Claro"
+  },
+  "\\nSMTP не настроен — письмо не отправлено": {
+    "en": "\\nSMTP is not configured - the letter was not sent",
+    "fr": "\\nSMTP n'est pas configuré - la lettre n'a pas été envoyée",
+    "es": "\\nSMTP no está configurado: la carta no fue enviada"
+  },
+  "например: Пассивные компоненты": {
+    "en": "for example: Passive components",
+    "fr": "par exemple : composants passifs",
+    "es": "por ejemplo: componentes pasivos"
+  },
+  "От кого (если отличается от логина)": {
+    "en": "From whom (if different from login)",
+    "fr": "De qui (si différent de la connexion)",
+    "es": "De quién (si es diferente al inicio de sesión)"
+  },
+  "Что делать по расписанию": {
+    "en": "What to do on a schedule",
+    "fr": "Que faire selon un horaire",
+    "es": "Qué hacer según un horario"
+  },
+  "Код $code занят карточкой «${clash.name}». Обновить её данными из этой формы?": {
+    "en": "The code $code is occupied by the card “${clash.name}”. Update it with data from this form?",
+    "fr": "Le code $code est occupé par la carte « ${clash.name} ». Le mettre à jour avec les données de ce formulaire ?",
+    "es": "El código $code lo ocupa la tarjeta “${clash.name}”. ¿Actualizarlo con datos de este formulario?"
+  },
+  "Восстановление из файла": {
+    "en": "Recovering from a file",
+    "fr": "Récupération à partir d'un fichier",
+    "es": "Recuperar de un archivo"
+  },
+  "Только CSV": {
+    "en": "CSV only",
+    "fr": "CSV uniquement",
+    "es": "Sólo archivos CSV"
+  },
+  "Настройки": {
+    "en": "Settings",
+    "fr": "Paramètres",
+    "es": "Ajustes"
+  },
+  "${items.size} из $total записей": {
+    "en": "${items.size} from $total records",
+    "fr": "${items.size} à partir des enregistrements $total",
+    "es": "${items.size} de registros $total"
+  },
+  "В файле нет записей": {
+    "en": "There are no entries in the file",
+    "fr": "Il n'y a aucune entrée dans le fichier",
+    "es": "No hay entradas en el archivo."
+  },
+  "Заменить": {
+    "en": "Replace",
+    "fr": "Remplacer",
+    "es": "Reemplazar"
+  },
+  "например: Резистор 10 кОм 1%": {
+    "en": "for example: Resistor 10 kOhm 1%",
+    "fr": "par exemple : Résistance 10 kOhm 1%",
+    "es": "por ejemplo: Resistencia 10 kOhm 1%"
+  },
+  "вручную": {
+    "en": "manually",
+    "fr": "manuellement",
+    "es": "a mano"
+  },
+  "Архив каталога предметов ${Fmt.human(System.currentTimeMillis())}": {
+    "en": "Item catalog archive ${Fmt.human(System.currentTimeMillis())}",
+    "fr": "Archives du catalogue d'articles ${Fmt.human(System.currentTimeMillis())}",
+    "es": "Archivo del catálogo de artículos ${Fmt.human(System.currentTimeMillis())}"
+  },
+  "Укажите название": {
+    "en": "Please enter a name",
+    "fr": "Veuillez entrer un nom",
+    "es": "Por favor ingresa un nombre"
+  },
+  "Период": {
+    "en": "Period",
+    "fr": "Période",
+    "es": "Período"
+  },
+  "период: каждые ${p.periodHours} ч": {
+    "en": "period: every ${p.periodHours} hours",
+    "fr": "période : toutes les heures ${p.periodHours}",
+    "es": "período: cada horas ${p.periodHours}"
+  },
+  "Если проект оказался полезен, вы можете поддержать его дальнейшее развитие добровольным взносом.": {
+    "en": "If the project was useful, you can support its further development with a voluntary contribution.",
+    "fr": "Si le projet s'est avéré utile, vous pouvez soutenir son développement ultérieur par une contribution volontaire.",
+    "es": "Si el proyecto fue útil, puedes apoyar su desarrollo con una contribución voluntaria."
+  },
+  "Импортировано: ${db.import(items, true)}": {
+    "en": "Imported: ${db.import(items, true)}",
+    "fr": "Importé : ${db.import(items, true)}",
+    "es": "Importado: ${db.import(items, true)}"
+  },
+  "Почтовый клиент (архив скачивается, письмо открывается)": {
+    "en": "Mail client (the archive is downloaded, the letter is opened)",
+    "fr": "Client de messagerie (l'archive est téléchargée, la lettre est ouverte)",
+    "es": "Cliente de correo (se descarga el archivo, se abre la carta)"
+  },
+  "Наведите камеру на штрих-код или QR-код": {
+    "en": "Point your camera at a barcode or QR code",
+    "fr": "Pointez votre appareil photo vers un code-barres ou un code QR",
+    "es": "Apunta tu cámara a un código de barras o código QR"
+  },
+  "Создано": {
+    "en": "Created",
+    "fr": "Créé",
+    "es": "Creado"
+  },
+  "По дате (новые сверху)": {
+    "en": "By date (newest on top)",
+    "fr": "Par date (le plus récent en haut)",
+    "es": "Por fecha (lo más nuevo arriba)"
+  },
+  "Без доступа к камере доступен только ручной ввод": {
+    "en": "Without camera access, only manual input is available",
+    "fr": "Sans accès à la caméra, seule la saisie manuelle est disponible",
+    "es": "Sin acceso a la cámara, solo está disponible la entrada manual"
+  },
+  "Файл полностью автономный: работает без интернета, из локальной папки, без установки. Данные лежат в localStorage этого браузера — регулярно делайте архив.": {
+    "en": "The file is completely offline: it works without the Internet, from a local folder, without installation. The data is in localStorage of this browser - make an archive regularly.",
+    "fr": "Le fichier est totalement hors ligne : il fonctionne sans Internet, depuis un dossier local, sans installation. Les données se trouvent dans le stockage local de ce navigateur - effectuez régulièrement une archive.",
+    "es": "El archivo está completamente fuera de línea: funciona sin Internet, desde una carpeta local, sin instalación. Los datos están en el almacenamiento local de este navegador; realice un archivo periódicamente."
+  },
+  "Архивация каталога": {
+    "en": "Catalog archiving",
+    "fr": "Archivage du catalogue",
+    "es": "Archivado de catálogos"
+  },
+  "По каталогу (Тип→Группа→…)": {
+    "en": "By catalog (Type→Group→…)",
+    "fr": "Par catalogue (Type→Groupe→…)",
+    "es": "Por catálogo (Tipo→Grupo→…)"
+  },
+  "Считайте штрих-код или QR камерой либо введите номер вручную": {
+    "en": "Read the barcode or QR camera or enter the number manually",
+    "fr": "Lisez le code-barres ou la caméra QR ou saisissez le numéro manuellement",
+    "es": "Lea el código de barras o la cámara QR o ingrese el número manualmente"
+  },
+  "Включить отправку": {
+    "en": "Enable sending",
+    "fr": "Activer l'envoi",
+    "es": "Habilitar envío"
+  },
+  "EmailJS (автоматически, нужен интернет и аккаунт)": {
+    "en": "EmailJS (automatically, internet and account required)",
+    "fr": "EmailJS (automatiquement, internet et compte requis)",
+    "es": "EmailJS (automáticamente, se requiere Internet y cuenta)"
+  },
+  "например: Резисторы": {
+    "en": "for example: Resistors",
+    "fr": "par exemple : Résistances",
+    "es": "por ejemplo: resistencias"
+  },
+  "Изменение карточки": {
+    "en": "Changing a card",
+    "fr": "Changer une carte",
+    "es": "Cambiar una tarjeta"
+  },
+  "Порт": {
+    "en": "Port",
+    "fr": "Port",
+    "es": "Puerto"
+  },
+  "Закрыть": {
+    "en": "Close",
+    "fr": "Fermer",
+    "es": "Cerca"
+  },
+  "Все группы": {
+    "en": "All groups",
+    "fr": "Tous les groupes",
+    "es": "Todos los grupos"
+  },
+  "Браузер не умеет работать по расписанию в закрытом состоянии: проверка срабатывает при открытии страницы и далее каждые 5 минут, пока она открыта. Плановая архивация без участия человека — в Android-приложении.": {
+    "en": "The browser cannot work according to a schedule when closed: the check is triggered when the page is opened and then every 5 minutes while it is open. Scheduled archiving without human intervention - in the Android application.",
+    "fr": "Le navigateur ne peut pas fonctionner selon un planning lorsqu'il est fermé : le contrôle est déclenché à l'ouverture de la page puis toutes les 5 minutes lorsqu'elle est ouverte. Archivage programmé sans intervention humaine - dans l'application Android.",
+    "es": "El navegador no puede funcionar según un horario cuando está cerrado: la verificación se activa cuando se abre la página y luego cada 5 minutos mientras está abierta. Archivado programado sin intervención humana - en la aplicación de Android."
+  },
+  "Раз в 2 недели": {
+    "en": "Once every 2 weeks",
+    "fr": "Une fois toutes les 2 semaines",
+    "es": "Una vez cada 2 semanas"
+  },
+  "Архивация и перенос": {
+    "en": "Archiving and transfer",
+    "fr": "Archivage et transfert",
+    "es": "Archivar y transferir"
+  },
+  "Отправить архив на e-mail": {
+    "en": "Send archive by e-mail",
+    "fr": "Envoyer l'archive par e-mail",
+    "es": "Enviar archivo por correo electrónico"
+  },
+  "Найдено записей: ${items.size}. В базе сейчас: ${db.count()}.\\n\\n": {
+    "en": "Records found: ${items.size}. In the database now: ${db.count()}.\\n\\n",
+    "fr": "Enregistrements trouvés : ${items.size}. Dans la base de données maintenant : ${db.count()}.\\n\\n",
+    "es": "Registros encontrados: ${items.size}. En la base de datos ahora: ${db.count()}.\\n\\n"
+  },
+  "Каталог предметов": {
+    "en": "Catalog of items",
+    "fr": "Catalogue d'articles",
+    "es": "catalogo de articulos"
+  },
+  "Каталог": {
+    "en": "Catalog",
+    "fr": "Catalogue",
+    "es": "Catálogo"
+  },
+  "Записей: ${db.count()}": {
+    "en": "Entries: ${db.count()}",
+    "fr": "Entrées : ${db.count()}",
+    "es": "Entradas: ${db.count()}"
+  },
+  "Восстановить из JSON": {
+    "en": "Recover from JSON",
+    "fr": "Récupérer à partir de JSON",
+    "es": "Recuperarse de JSON"
+  },
+  "Записей в каталоге: $n · $period · архивов на устройстве: $files$last": {
+    "en": "Directory entries: $n · $period · archives on the device: $files$last",
+    "fr": "Entrées du répertoire : $n · $period · archives sur l'appareil : $files$last",
+    "es": "Entradas de directorio: $n · $period · archivos en el dispositivo: $files$last"
+  },
+  "Удалить карточку?": {
+    "en": "Delete card?",
+    "fr": "Supprimer la carte ?",
+    "es": "¿Eliminar tarjeta?"
+  },
+  "Группа": {
+    "en": "Group",
+    "fr": "Groupe",
+    "es": "Grupo"
+  },
+  "Поиск по коду, названию, комментарию и категориям (любая часть, несколько слов)": {
+    "en": "Search by code, title, comment and categories (any part, several words)",
+    "fr": "Recherche par code, titre, commentaire et catégories (n'importe quelle partie, plusieurs mots)",
+    "es": "Búsqueda por código, título, comentario y categorías (cualquier parte, varias palabras)"
+  },
+  "Серийный номер / код": {
+    "en": "Serial number/code",
+    "fr": "Numéro/code de série",
+    "es": "Número/código de serie"
+  },
+  "Каждый час": {
+    "en": "Every hour",
+    "fr": "Toutes les heures",
+    "es": "Cada hora"
+  },
+  "Как на устройстве": {
+    "en": "Same as on device",
+    "fr": "Identique à l'appareil",
+    "es": "Igual que en el dispositivo"
+  },
+  "Очистить форму": {
+    "en": "Clear form",
+    "fr": "Formulaire clair",
+    "es": "Borrar formulario"
+  },
+  "Фильтр: Подгруппа": {
+    "en": "Filter: Subgroup",
+    "fr": "Filtrer : sous-groupe",
+    "es": "Filtro: Subgrupo"
+  },
+  "Отправка архива на e-mail": {
+    "en": "Sending an archive by e-mail",
+    "fr": "Envoi d'une archive par e-mail",
+    "es": "Enviar un archivo por correo electrónico"
+  },
+  "Дата и время подставляются автоматически, нажмите для изменения": {
+    "en": "Date and time are entered automatically, click to change",
+    "fr": "La date et l'heure sont saisies automatiquement, cliquez pour modifier",
+    "es": "La fecha y la hora se ingresan automáticamente, haga clic para cambiar"
+  },
+  "«${item.name}» (${item.code}) будет удалена из каталога.": {
+    "en": "\"${item.name}\" (${item.code}) will be removed from the directory.",
+    "fr": "\"${item.name}\" (${item.code}) sera supprimé du répertoire.",
+    "es": "\"${item.name}\" (${item.code}) se eliminará del directorio."
+  },
+  "Подсветка": {
+    "en": "Flashlight",
+    "fr": "Lampe torche",
+    "es": "Linterna"
+  },
+  "Пароль приложения": {
+    "en": "Application password",
+    "fr": "Mot de passe de l'application",
+    "es": "Contraseña de la aplicación"
+  },
+  "Тип: все": {
+    "en": "Type: all",
+    "fr": "Type : tous",
+    "es": "Tipo: todos"
+  },
+  "Новая карточка": {
+    "en": "New card",
+    "fr": "Nouvelle carte",
+    "es": "Nueva tarjeta"
+  },
+  "код": {
+    "en": "code",
+    "fr": "code",
+    "es": "código"
+  },
+  "Удалить запись": {
+    "en": "Delete entry",
+    "fr": "Supprimer l'entrée",
+    "es": "Eliminar entrada"
+  },
+  "Код скопирован": {
+    "en": "Code copied",
+    "fr": "Code copié",
+    "es": "Código copiado"
+  },
+  "Удалено": {
+    "en": "Deleted",
+    "fr": "Supprimé",
+    "es": "Eliminado"
+  },
+  "Тёмная": {
+    "en": "Dark",
+    "fr": "Sombre",
+    "es": "Oscuro"
+  },
+  "Код уже есть в базе": {
+    "en": "The code is already in the database",
+    "fr": "Le code est déjà dans la base de données",
+    "es": "El código ya está en la base de datos."
+  },
+  "Записей нет. Отсканируйте код или заполните форму выше.": {
+    "en": "There are no entries. Scan the code or fill out the form above.",
+    "fr": "Il n'y a aucune entrée. Scannez le code ou remplissez le formulaire ci-dessus.",
+    "es": "No hay entradas. Escanee el código o complete el formulario de arriba."
+  },
+  "Фильтр: Группа": {
+    "en": "Filter: Group",
+    "fr": "Filtrer : Groupe",
+    "es": "Filtro: Grupo"
+  },
+  "\\nОтправлен на ${p.mailTo}": {
+    "en": "\\nSent to ${p.mailTo}",
+    "fr": "\\nEnvoyé à ${p.mailTo}",
+    "es": "\\nEnviado a ${p.mailTo}"
+  },
+  "Ошибка архивации: ${e.message}": {
+    "en": "Archiving error: ${e.message}",
+    "fr": "Erreur d'archivage : ${e.message}",
+    "es": "Error de archivado: ${e.message}"
+  },
+  "Комментарий": {
+    "en": "Comment",
+    "fr": "Commentaire",
+    "es": "Comentario"
+  },
+  "Отправить через почтовый клиент": {
+    "en": "Send via email client",
+    "fr": "Envoyer via un client de messagerie",
+    "es": "Enviar a través del cliente de correo electrónico"
+  },
+  "Пароль хранится только в памяти этого приложения и используется исключительно для подключения к указанному SMTP-серверу. Для Яндекс/Gmail нужен «пароль приложения», а не обычный пароль. Плановая архивация выполняется системным планировщиком: точное время может сдвигаться, если телефон в глубоком энергосбережении.": {
+    "en": "The password is stored only in the memory of this application and is used exclusively to connect to the specified SMTP server. Yandex/Gmail requires an “application password”, not a regular password. Scheduled archiving is performed by the system scheduler: the exact time may shift if the phone is in deep power saving mode.",
+    "fr": "Le mot de passe est stocké uniquement dans la mémoire de cette application et est utilisé exclusivement pour se connecter au serveur SMTP spécifié. Yandex/Gmail nécessite un « mot de passe d'application », pas un mot de passe ordinaire. L'archivage programmé est effectué par le planificateur système : l'heure exacte peut changer si le téléphone est en mode d'économie d'énergie approfondie.",
+    "es": "La contraseña se almacena únicamente en la memoria de esta aplicación y se utiliza exclusivamente para conectarse al servidor SMTP especificado. Yandex/Gmail requiere una \"contraseña de aplicación\", no una contraseña normal. El archivado programado lo realiza el programador del sistema: la hora exacta puede cambiar si el teléfono está en modo de ahorro de energía profundo."
+  },
+  "Кому (можно несколько через запятую)": {
+    "en": "To (maybe several separated by commas)",
+    "fr": "À (peut-être plusieurs séparés par des virgules)",
+    "es": "Para (tal vez varios separados por comas)"
+  },
+  "например: резистор 10к  или  2000006": {
+    "en": "for example: resistor 10k or 2000006",
+    "fr": "par exemple : résistance 10k ou 2000006",
+    "es": "por ejemplo: resistencia 10k o 2000006"
+  },
+  "Можно считать USB-сканером (он вводит код как клавиатура), камерой или ввести вручную": {
+    "en": "Can be read by USB scanner (it enters code like a keyboard), camera, or entered manually",
+    "fr": "Peut être lu par un scanner USB (il saisit le code comme un clavier), un appareil photo ou saisi manuellement",
+    "es": "Puede leerse mediante un escáner USB (ingresa código como un teclado), una cámara o ingresarse manualmente"
+  },
+  "«Заменить» — очистит базу и запишет только импортируемое.": {
+    "en": "“Replace” will clear the database and record only what is imported.",
+    "fr": "« Remplacer » effacera la base de données et enregistrera uniquement ce qui est importé.",
+    "es": "\"Reemplazar\" borrará la base de datos y registrará solo lo que se importe."
+  },
+  "$total записей в каталоге": {
+    "en": "$total directory entries",
+    "fr": "Entrées du répertoire $total",
+    "es": "Entradas del directorio $total"
+  },
+  "Отсканируйте этот QR-код в вашем банковском приложении.": {
+    "en": "Scan this QR code in your banking app.",
+    "fr": "Scannez ce code QR dans votre application bancaire.",
+    "es": "Escanea este código QR en tu aplicación bancaria."
+  },
+  "Архив создан: ${file.name} (${file.length() / 1024} КБ)": {
+    "en": "Archive created by: ${file.name} (${file.length() / 1024} KB)",
+    "fr": "Archive créée par : ${file.name} (${file.length() / 1024} Ko)",
+    "es": "Archivo creado por: ${file.name} (${file.length() / 1024} KB)"
+  },
+  "Создать архив сейчас": {
+    "en": "Create archive now",
+    "fr": "Créer une archive maintenant",
+    "es": "Crear archivo ahora"
+  },
+  "Изменить": {
+    "en": "Edit",
+    "fr": "Modifier",
+    "es": "Editar"
+  },
+  "«Объединить» — обновит совпадающие по коду и добавит новые.\\n": {
+    "en": "“Merge” - will update matching codes and add new ones.\\n",
+    "fr": "\"Fusionner\" - mettra à jour les codes correspondants et en ajoutera de nouveaux.\\n",
+    "es": "“Fusionar”: actualizará los códigos coincidentes y agregará otros nuevos.\\n"
+  },
+  "Создать архив и отправить сейчас": {
+    "en": "Create an archive and send now",
+    "fr": "Créez une archive et envoyez-la maintenant",
+    "es": "Crea un archivo y envíalo ahora"
+  }
+}

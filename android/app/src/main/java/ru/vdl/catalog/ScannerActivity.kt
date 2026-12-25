@@ -45,7 +45,7 @@ class ScannerActivity : AppCompatActivity() {
 
     private val askCamera = registerForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
         if (granted) startCamera() else {
-            Toast.makeText(this, "Без доступа к камере доступен только ручной ввод", Toast.LENGTH_LONG).show()
+            Toast.makeText(this, tr(R.string.ui_8a9804a8774b), Toast.LENGTH_LONG).show()
             manualInput()
         }
     }
@@ -92,7 +92,7 @@ class ScannerActivity : AppCompatActivity() {
                 provider.unbindAll()
                 camera = provider.bindToLifecycle(this, CameraSelector.DEFAULT_BACK_CAMERA, preview, analysis)
             } catch (e: Exception) {
-                Toast.makeText(this, "Камера недоступна: ${e.message}", Toast.LENGTH_LONG).show()
+                Toast.makeText(this, tr(R.string.ui_9d31b29a373b, e.message), Toast.LENGTH_LONG).show()
                 manualInput()
             }
         }, ContextCompat.getMainExecutor(this))
@@ -126,7 +126,7 @@ class ScannerActivity : AppCompatActivity() {
         Barcode.FORMAT_DATA_MATRIX -> "DataMatrix"
         Barcode.FORMAT_PDF417 -> "PDF417"
         Barcode.FORMAT_AZTEC -> "Aztec"
-        else -> "код"
+        else -> tr(R.string.ui_87fc5157a761)
     }
 
     private fun deliver(code: String, format: String) {
@@ -144,16 +144,16 @@ class ScannerActivity : AppCompatActivity() {
 
     private fun manualInput() {
         val edit = EditText(this).apply {
-            hint = "Введите номер"
+            hint = tr(R.string.ui_c69f4ce2b284)
             setSingleLine()
             setPadding(48, 32, 48, 32)
         }
         AlertDialog.Builder(this)
             .setTitle(R.string.manual_input)
             .setView(edit)
-            .setPositiveButton("ОК") { _, _ ->
+            .setPositiveButton(tr(R.string.ui_dc0de6b1dc5c)) { _, _ ->
                 val text = edit.text.toString().trim()
-                if (text.isNotEmpty()) deliver(text, "вручную")
+                if (text.isNotEmpty()) deliver(text, tr(R.string.ui_4699275a1100))
                 else finish()
             }
             .setNegativeButton(R.string.cancel) { _, _ -> finish() }

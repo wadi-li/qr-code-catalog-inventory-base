@@ -23,7 +23,7 @@ android {
         targetSdk = 35
         versionCode = 2
         versionName = "2.0"
-        resourceConfigurations += listOf("ru", "en")
+        resourceConfigurations += listOf("ru", "en", "fr", "es")
     }
 
     val ksFile = ks("storeFile", "KS_FILE")
@@ -37,6 +37,10 @@ android {
     }
 
     buildTypes {
+        debug {
+            applicationIdSuffix = ".debug"
+            versionNameSuffix = "-debug"
+        }
         release {
             isMinifyEnabled = false
             signingConfigs.findByName("release")?.let { signingConfig = it }

@@ -54,7 +54,7 @@
                     style="@style/Widget.Material3.Button.OutlinedButton"
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
-                    android:text="Тип: все"
+                    android:text="@string/ui_e756fd37994c"
                     android:textSize="12sp" />
 
                 <com.google.android.material.button.MaterialButton
@@ -63,7 +63,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginStart="6dp"
-                    android:text="Группа: все"
+                    android:text="@string/ui_52fa085382e1"
                     android:textSize="12sp" />
 
                 <com.google.android.material.button.MaterialButton
@@ -72,7 +72,7 @@
                     android:layout_width="wrap_content"
                     android:layout_height="wrap_content"
                     android:layout_marginStart="6dp"
-                    android:text="Сортировка"
+                    android:text="@string/ui_66d6d374ce92"
                     android:textSize="12sp" />
             </LinearLayout>
         </HorizontalScrollView>
@@ -85,7 +85,7 @@
             android:layout_marginTop="8dp"
             android:textSize="12sp"
             android:textColor="?android:attr/textColorSecondary"
-            android:text="0 записей" />
+            android:text="@string/ui_166c5ae1f135" />
 
         <androidx.recyclerview.widget.RecyclerView
             android:id="@+id/list"
@@ -118,7 +118,7 @@
             android:textSize="14sp"
             android:textColor="?android:attr/textColorSecondary"
             android:visibility="gone"
-            android:text="Записей нет. Нажмите «Сканировать», чтобы считать код бирки, или «+» для ручного ввода." />
+            android:text="@string/ui_0e3d0be95dbd" />
     </LinearLayout>
 
     <com.google.android.material.floatingactionbutton.FloatingActionButton

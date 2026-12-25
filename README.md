@@ -2,10 +2,10 @@
   <h1>Каталог предметов 2.0</h1>
   <p><strong>Каталог, QR- и штрих-коды, инвентаризация оборудования и вещей</strong></p>
   <p>
-    <a href="https://github.com/wadi-li/qr-code-catalog-inventory-base/raw/refs/heads/main/release/KatalogPredmetov-2.0.apk"><img src="assets/download-apk.svg" alt="Скачать APK" width="190"></a>
+    <a href="https://github.com/wadi-li/qr-code-catalog-inventory-base/raw/refs/heads/main/release/QR-code-Inventory-Database.apk"><img src="assets/download-apk.svg" alt="Скачать APK" width="190"></a>
     <a href="https://github.com/wadi-li/qr-code-catalog-inventory-base/archive/refs/heads/main.zip"><img src="assets/download-zip.svg" alt="Скачать ZIP" width="190"></a>
   </p>
-  <p>Версия 2.0 · Android 7.0+ · 27,7 МБ</p>
+  <p>Android 7.0+ · Многоязычная отладочная сборка</p>
   <p><a href="https://wadi-li.github.io/qr-code-catalog-inventory-base/web/index.html">Веб-версия</a> · <a href="https://github.com/wadi-li/qr-code-catalog-inventory-base/tree/main/android">Исходный код Android</a> · <a href="https://github.com/wadi-li/qr-code-catalog-inventory-base/releases">Все релизы</a></p>
   <p><img src="assets/barcode-label.jpg" alt="Фотография штрихкода на бирке предмета" width="420"></p>
 </div>
@@ -17,25 +17,29 @@
 QR) — первое поле и ключ записи. Дата и время создания подставляются автоматически,
 но их можно изменить вручную.
 
+**Загрузка APK:** текущая многоязычная сборка подписана отладочным ключом. Она устанавливается отдельно от подписанного релиза 2.0. [Подписанный релиз 2.0](release/QR-code-Inventory-Database-2.0-signed.apk) сохраняется для обновлений существующей установки.
+
+**Языки интерфейса:** русский, English, Français, Español. Выбор языка доступен в меню Android и в верхней панели веб-версии.
+
 ## Состав поставки
 
 | Файл | Что это |
 |---|---|
 | `android/` | Исходники Android-приложения (Kotlin, Gradle) |
 | `web/index.html` | Веб-версия для компьютера: один автономный файл, интернет не нужен |
-| `release/KatalogPredmetov-2.0.apk` | Готовое приложение для Android 7.0+ (подписанный релиз, 27 МБ) |
+| `release/QR-code-Inventory-Database.apk` | Многоязычная отладочная сборка для Android 7.0+ |
 
 ---
 
 ## 1. Установка Android-приложения
 
-1. Скопируйте `KatalogPredmetov-2.0.apk` на телефон.
+1. Скопируйте `QR-code-Inventory-Database.apk` на телефон.
 2. Откройте файл, разрешите «Установка из этого источника» (Настройки → Приложения →
    Специальный доступ → Установка неизвестных приложений).
 3. При первом запуске сканера разрешите доступ к камере, а для уведомлений об архиве —
    разрешение на уведомления (Android 13+ спрашивает отдельно).
 
-Пакет: `ru.vdl.catalog`, версия 2.0 (versionCode 2). Подпись: SHA-256
+Подписанный релиз 2.0: пакет `ru.vdl.catalog`, versionCode 2. Отпечаток сертификата SHA-256
 `0fa397ed497146e9d46d1e60338e2e8d5abafd52f7a0be604c7a74bed06856be`.
 
 ### Что внутри

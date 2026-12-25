@@ -11,5 +11,5 @@ dependencyResolutionManagement {
         mavenCentral()
     }
 }
-rootProject.name = "KatalogPredmetov"
+rootProject.name = "QR-code-Inventory-Database"
 include(":app")
