@@ -1,19 +1,12 @@
 <div align="center">
-
-<img src="https://bwipjs-api.metafloor.com/?bcid=code128&text=89037625775&scale=3&height=15&includetext&backgroundcolor=FFFFFF" alt="Штрих-код Code 128: 89037625775" width="420">
-
-# Каталог предметов 2.0
-
-**Каталог, QR- и штрих-коды, инвентаризация оборудования и вещей**
-
-<a href="https://github.com/wadi-li/qr-code-catalog-inventory-base/raw/refs/heads/main/release/KatalogPredmetov-2.0.apk">
-  <img src="https://img.shields.io/badge/%D0%A1%D0%9A%D0%90%D0%A7%D0%90%D0%A2%D0%AC%20APK-Android%207.0%2B-15803d?style=for-the-badge&logo=android&logoColor=white" alt="СКАЧАТЬ APK для Android" height="64">
-</a>
-
-**Версия 2.0 · Android 7.0+ · 27,7 МБ**
-
-[Веб-версия](web/index.html) · [Исходный код Android](android/) · [Все релизы](https://github.com/wadi-li/qr-code-catalog-inventory-base/releases)
-
+  <h1>Каталог предметов 2.0</h1>
+  <p><strong>Каталог, QR- и штрих-коды, инвентаризация оборудования и вещей</strong></p>
+  <p>
+    <a href="https://github.com/wadi-li/qr-code-catalog-inventory-base/raw/refs/heads/main/release/KatalogPredmetov-2.0.apk"><img src="assets/download-apk.svg" alt="Скачать APK" width="190"></a>
+    <a href="https://github.com/wadi-li/qr-code-catalog-inventory-base/archive/refs/heads/main.zip"><img src="assets/download-zip.svg" alt="Скачать ZIP" width="190"></a>
+  </p>
+  <p>Версия 2.0 · Android 7.0+ · 27,7 МБ</p>
+  <p><a href="https://wadi-li.github.io/qr-code-catalog-inventory-base/web/index.html">Веб-версия</a> · <a href="https://github.com/wadi-li/qr-code-catalog-inventory-base/tree/main/android">Исходный код Android</a> · <a href="https://github.com/wadi-li/qr-code-catalog-inventory-base/releases">Все релизы</a></p>
 </div>
 
 ---
@@ -173,9 +166,9 @@ GitHub Actions (`.github/workflows/android.yml`) собирает debug APK пр
 
 **Поддержать через Т-Банк**
 
-<a href=".github/donate-qr.png"><img src=".github/donate-qr.png" alt="QR-код для поддержки разработки через Т-Банк" width="220"></a>
+<a href="assets/donate-qr.png"><img src="assets/donate-qr.png" alt="QR-код для поддержки разработки через Т-Банк" width="220"></a>
 
-Отсканируйте этот QR-код в вашем банковском приложении. [Открыть QR-код](.github/donate-qr.png).
+Отсканируйте этот QR-код в вашем банковском приложении. [Открыть QR-код](assets/donate-qr.png).
 
 100 ₽ · 300 ₽ · 500 ₽ · 1000 ₽ · Любая сумма
 
